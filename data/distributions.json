@@ -1,8 +1,8 @@
 {
   "symbol": "JEPQ",
-  "updated": "2026-12-31",
-  "lastClose": 55.15,
-  "lastCloseDate": "2026-12-30",
+  "updated": "2027-01-01",
+  "lastClose": 54.04,
+  "lastCloseDate": "2026-12-31",
   "expenseRatio": 0.35,
   "distributions": [
     {
@@ -119,6 +119,11 @@
       "ex": "2026-12-01",
       "pay": "2026-12-03",
       "amount": 0.64
+    },
+    {
+      "ex": "2026-12-31",
+      "pay": "2027-01-04",
+      "amount": 0.727
     }
   ]
 }
